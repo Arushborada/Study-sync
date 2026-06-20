@@ -1,0 +1,6 @@
+{
+  "name": "StudySync",
+  "description": "A modern AI-powered study revision and performance tracking app. Helps tracking topics using spaced repetition and visualizes academic progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
